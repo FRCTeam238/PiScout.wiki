@@ -1,6 +1,6 @@
 To install and run PiScout locally:
 1. Install Python 3.6
-2. Install the following Python packages
+2. Install the following Python packages:
   * CherryPy
   * MatPlotLib
   * NumPy

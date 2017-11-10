@@ -11,7 +11,7 @@ Once you are signed into the AWS console, you will need to create the EC2 instan
 From the AWS console:
 1. Click EC2 to open the EC2 Management Console
 2. Click "AMIs" on the left sidebar.
-3. Click the dropdown that says **Owned by me** and change it to **Public images**. In the search box, paste the following: **ami-0248f778**. Right click on the entry that appears (you can verify that the AMI name says PiScoutServer) and select **Launch**
+3. Click the dropdown that says **Owned by me** and change it to **Public images**. In the search box, paste the following: **ami-c243fcb8**. Right click on the entry that appears (you can verify that the AMI name says PiScoutServer) and select **Launch**
 4. The default selected value should be **t2.micro**, ensure this is selected, then click **Next: Configure Instance Details**. Click through **Next** on the next few screens until you reach **Step 6: Configure Security Group**
 5. In this step you will create rules to allow web traffic out from the server. There will be a default rule already created for RDP, leave that in place. 
     * Click Add Rule and select HTTP from the Type dropdown

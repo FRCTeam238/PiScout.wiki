@@ -6,6 +6,6 @@ The pages below document some of the system function and how you may want to upd
 
 * [[Installing PiScout|Local-installation]]
 * [[Setting up a remote server with AWS|Remote-Server-using-AWS]]
-* [[Updating PiScout values for your team|Team-Specific-Updates]]
+* [[Configuring PiScout values for your team|Team-Specific-Updates]]
 * [[Updating PiScout for a new game|Game-Specific-Updates]]
 * [[Using PiScout|Using-PiScout]]

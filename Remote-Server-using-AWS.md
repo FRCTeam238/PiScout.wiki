@@ -36,8 +36,8 @@ To access the server, we will use a program built into Windows called Remote Des
 3. Enter this address into the **Computer** box in Remote Desktop Connection.
 4. Click **Connect** then click **Connect** again if a security window appears
 5. Click **Use another account**. Enter the credentials:
-    *Username: PiScoutAdmin
-    *Password: PiScoutPass123!
+    * Username: PiScoutAdmin
+    * Password: PiScoutPass123!
 6. Click Yes on the certificate warning.
 7. It is recommended to change the user password.
 

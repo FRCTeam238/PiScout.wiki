@@ -26,7 +26,7 @@ The compare alliances button pulls up a page where you can enter two alliances t
 
 # Match Schedule
 Currently there are only links to access your team's schedule and the full match schedule, though a more flexible filter is on the list of possible future development. Other team's schedules can be accessed by using the ?n=#### parameter after the matches URL to specify the team number. If an internet connection is available, the scores of completed matches will be populated in the table. Clicking on the match number of any match will bring up an Alliance Compare for that match.
-**For this page to work, this page or the Rankings page, must have been opened at least once with an internet connection after the match schedule for the event was published**
+    **For this page to work, this page or the Rankings page, must have been opened at least once with an internet connection after the match schedule for the event was published**
 
 # Edit
 The Edit page can be used to edit match data. The drop-down at the top is used to select which match to edit and is populated with flagged matches prepended with an asterisk and sorted to the top. Edits are only saved when the Submit button on the bottom is pressed.

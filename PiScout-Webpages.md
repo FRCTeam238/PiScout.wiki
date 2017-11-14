@@ -10,6 +10,7 @@ The PiScout homepage shows a table of the selected statistical data from the cur
 # Team page
 The individual team page displays all of the data about a team for the current event
 * The box near the top of the page provides a summary of the team using average data
+     * If there are less than 4 matches of data for the current event, the program will check for (and display if available) data from the last event where this team was scouted as well.
 * The chart plots the teams performance over their matches in the defined chart categories
 * The table displays the data about each of the teams matches. The flag button can be used to flag any suspect match and remove that data from charts and statistical calculations. The edit button can be used to jump to the Edit page with this match pulled up.
 * If the server is connected to the internet, a robot image will be retrieved from The Blue Alliance if available.

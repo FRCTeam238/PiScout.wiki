@@ -20,6 +20,6 @@
 9. Update predictScore to use Scout fields to predict an alliances score and any additional RP earned
 
 # Update Events
-In web/static/index.html search for **Set Event** to locate the drop-down menu for events. Update to match the events you plan to go to. If you add events during the season, simply come back and add a new item.
+In web/static/index.html search for **Set Event** to locate the drop-down menu for events. Update to match the events you plan to go to using the event codes from The Blue Alliance (these are the year followed by the FIRST event code which can be found on this page: https://frc-events.firstinspires.org/2018/events). If you add events during the season, simply come back and add a new item.
 
 Update event.py to set the default event to your first event. Then during the season, to prep for each event, set event.py to the new event on both the local (so the data ends up in the correct event) and remote (so the webpage defaults to the desired events) servers.

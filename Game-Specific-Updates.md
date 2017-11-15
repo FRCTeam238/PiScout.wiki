@@ -4,7 +4,9 @@
 1. Determine what data you want scouts to capture and what statistical data you want to store (e.g. in 2017, we had scouts capture High Fuel and Low Fuel, but the statistical data simply represented Fuel Points)
 
 ## Creating the scouting sheet
-2. Use the template to create a scouting sheet that captures the desired data
+2. Use Google Sheets to create a scouting sheet that captures the desired data. A template can be found [here](https://docs.google.com/spreadsheets/d/1OpDZIP1_s6ELRQH812t6ALD6F5lq4LxjT3PGPMmEvRo/edit?usp=sharing). While the Team Number and Match info fields are in the template, you may move them and update the software accordingly when updating the rest of the sheet data.
+
+**Note: Make sure to copy any changes down to the second and third sections of the form!**
 
 ## Update field names and sheet processing
 3. Update the Dictionaries at the top of gamespecific.py with the appropriate field names for the scouting data, statistical data, and chart data

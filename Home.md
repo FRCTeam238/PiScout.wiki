@@ -8,6 +8,9 @@ If you decide to use the system, we would love to hear about it. Shoot us an e-m
 
 The pages below document some of the system function and how you may want to update it for your team or a new game.
 
+Our 2018 sheets can be found here:
+[Pit Sheet](https://drive.google.com/open?id=1wUzY4EfPKv2SmEm8Y7Ln-2NCp4wbRqaMf6_NzOCcf7M)
+[Match Sheet](https://docs.google.com/spreadsheets/d/1rUGU_ZFq72gg0lTvoLZiPuYR80mbXg2PkW_9YeL50ps/edit?usp=sharing)
 ## Setting up PiScout
 * [[Installing PiScout|Local-installation]]
 * [[Setting up a remote server with AWS|Remote-Server-using-AWS]]
